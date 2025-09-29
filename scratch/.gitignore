@@ -4,5 +4,7 @@
 
 !nested-subdir/
 !subdir/
+!pa-2/
 !scratch-simulator.cc
 !CMakeLists.txt
+
