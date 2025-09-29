@@ -1,0 +1,10 @@
+{
+  "name": "ns-3 dev container",
+  "image": "mcr.microsoft.com/devcontainers/cpp:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    }
+  },
+  "remoteUser": "vscode"
+}
